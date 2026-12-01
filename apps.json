@@ -54,6 +54,19 @@
       "backupEn": "No in-app backup or photo cloud sync is provided. Deleting the app may erase your local data.",
       "purchasesJa": "広告削除は日本で税込480円の買い切りです。購入済みの場合は設定の「購入を復元」から復元できます。",
       "purchasesEn": "Remove Ads is a one-time purchase (JPY 480 including tax in Japan). Restore it in app settings."
+    },
+    {
+      "id": "photo-cleanup-ios",
+      "name": "写真整理（Photo Cleanup）",
+      "emoji": "🖼️",
+      "descriptionJa": "iPhoneの写真や動画を見直し、スワイプ・類似比較・容量順で整理するアプリ。",
+      "descriptionEn": "Review and organize iPhone photos and videos with swipes, similar-photo comparison and measured sizes.",
+      "saveJa": "写真識別子、仕分け・整理進捗、類似候補や削除記録等を端末内に保存します。画像解析は端末内です。",
+      "saveEn": "Photo identifiers, organizing progress, similar candidates and deletion records are stored on-device. Image analysis is local.",
+      "backupJa": "整理記録の専用バックアップ・機種間同期は未提供です。アプリ削除で記録が失われる場合があります。写真削除はiCloud写真にも同期される場合があります。",
+      "backupEn": "No dedicated backup or cross-device sync of organizing records is provided. Removing the app may erase records. Photo deletion may sync via iCloud Photos.",
+      "purchasesJa": "広告なし購入は買い切りです。購入済みの場合は設定から復元できます。価格はApp Storeの表示に従います。",
+      "purchasesEn": "Remove Ads is a one-time purchase. If purchased, restore in Settings; see App Store for price."
     }
   ]
 }
