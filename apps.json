@@ -67,6 +67,19 @@
       "backupEn": "No dedicated backup or cross-device sync of organizing records is provided. Removing the app may erase records. Photo deletion may sync via iCloud Photos.",
       "purchasesJa": "広告なし購入は買い切りです。購入済みの場合は設定から復元できます。価格はApp Storeの表示に従います。",
       "purchasesEn": "Remove Ads is a one-time purchase. If purchased, restore in Settings; see App Store for price."
+    },
+    {
+      "id": "video-join-ios",
+      "name": "シンプル動画結合（Simple Video Join）",
+      "emoji": "🎬",
+      "descriptionJa": "写真ライブラリやファイルの動画を、選んだ順番で1本に結合するアプリ。",
+      "descriptionEn": "Join videos from Photos or Files in your chosen order.",
+      "saveJa": "選択した動画の作業コピーと完成動画を端末内で処理します。保存した動画は写真アプリに追加されます。元の動画は変更しません。",
+      "saveEn": "Selected working copies and joined videos are processed on-device. Saved videos are added to Photos. Originals are not modified.",
+      "backupJa": "編集中の作業データの専用バックアップ・同期はありません。アプリ削除で作業データが失われる場合があります。写真アプリに保存済みの動画はアプリの削除だけでは消えません。",
+      "backupEn": "No dedicated backup or synchronization of editing data is provided. Removing the app may erase its working data, but not videos already saved in Photos.",
+      "purchasesJa": "広告なし購入は買い切りで、設定から復元できます。価格はApp Storeの表示に従います。任意の動画広告で報酬が成立すると当日中の広告を非表示にできます。",
+      "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See App Store for price. An optional rewarded ad can hide ads until the end of the local day."
     }
   ]
 }
