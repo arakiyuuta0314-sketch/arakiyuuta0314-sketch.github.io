@@ -1,1 +1,98 @@
-ewogICJzY2hlbWFWZXJzaW9uIjogMSwKICAiY29udGFjdEVtYWlsIjogInl1dGEucm9vbS5pbmZvQGdtYWlsLmNvbSIsCiAgInByaXZhY3lQb2xpY3lVcmwiOiAiaHR0cHM6Ly9hcmFraXl1dXRhMDMxNC1za2V0Y2guZ2l0aHViLmlvL2FwcC1sZWdhbC1wYWdlcy9wcml2YWN5LyIsCiAgImFwcHMiOiBbCiAgICB7CiAgICAgICJpZCI6ICJmbGlwLWZpeC1tYXJrZXQiLAogICAgICAibmFtZSI6ICJGTElQICYgRklYIE1hcmtldCIsCiAgICAgICJlbW9qaSI6ICLwn5SnIiwKICAgICAgImRlc2NyaXB0aW9uSmEiOiAi44Oi44OO44KS5L+u55CG44GX44Gm44CB44GK5bqX44Go6KGX44KS6IKy44Gm44KL44Ky44O844Og44CCIiwKICAgICAgImRlc2NyaXB0aW9uRW4iOiAiQSByZXBhaXIgYW5kIHRvd24tYnVpbGRpbmcgZ2FtZS4iLAogICAgICAic2F2ZUphIjogIuOCsuODvOODoOOBrumAsuihjOOBr+err+acq+WGheOBq+S/neWtmOOBl+OBvuOBmeOAguOCr+ODqeOCpuODieWQjOacn+OBr+OBguOCiuOBvuOBm+OCk+OAgiIsCiAgICAgICJzYXZlRW4iOiAiR2FtZSBwcm9ncmVzcyBpcyBzdG9yZWQgb24geW91ciBkZXZpY2UuIENsb3VkIHN5bmMgaXMgbm90IGF2YWlsYWJsZS4iLAogICAgICAiYmFja3VwSmEiOiAi44Ki44OX44Oq44KS5YmK6Zmk44GZ44KL44Go6YCy6KGM54q25rOB44GM5aSx44KP44KM44KL5aC05ZCI44GM44GC44KK44G+44GZ44CCIiwKICAgICAgImJhY2t1cEVuIjogIkRlbGV0aW5nIHRoZSBhcHAgbWF5IGVyYXNlIGxvY2FsbHkgc2F2ZWQgcHJvZ3Jlc3MuIiwKICAgICAgInB1cmNoYXNlc0phIjogIuW6g+WRiuWJiumZpOOBruizvOWFpeapn+iDveOBjOOBguOCi+WgtOWQiOOBr+OAgeOCsuODvOODoOOBruioreWumuOBi+OCieizvOWFpeOBruW+qeWFg+OCkuihjOOBiOOBvuOBmeOAgiIsCiAgICAgICJwdXJjaGFzZXNFbiI6ICJJZiBSZW1vdmUgQWRzIGlzIGF2YWlsYWJsZSwgdXNlIFJlc3RvcmUgUHVyY2hhc2VzIGluIHRoZSBnYW1lJ3Mgc2V0dGluZ3MuIgogICAgfSwKICAgIHsKICAgICAgImlkIjogImNvaW5qYXI1MDAiLAogICAgICAibmFtZSI6ICLjgZPjgaTjgZPjgaQ1MDDlhobosq/ph5EiLAogICAgICAiZW1vamkiOiAi8J+QtyIsCiAgICAgICJkZXNjcmlwdGlvbkphIjogIjUwMOWGhueOieOBruiyr+mHkeiomOmMsuOBqOebruaomeOCkuaJi+i7veOBq+euoeeQhuOBmeOCi+OCouODl+ODquOAgiIsCiAgICAgICJkZXNjcmlwdGlvbkVuIjogIkEgc2ltcGxlIHRyYWNrZXIgZm9yIDUwMC15ZW4gY29pbiBzYXZpbmdzIGFuZCBnb2Fscy4iLAogICAgICAic2F2ZUphIjogIuiyr+mHkemhjeODu+ebruaomeODu+WxpeattOOBr+err+acq+WGheOBq+S/neWtmOOBl+OBvuOBmeOAgumWi+eZuuiAheOBuOOBruiHquWLlemAgeS/oeOBr+OBguOCiuOBvuOBm+OCk+OAgiIsCiAgICAgICJzYXZlRW4iOiAiWW91ciBzYXZpbmdzLCBnb2FscyBhbmQgaGlzdG9yeSBhcmUgc3RvcmVkIGxvY2FsbHksIHdpdGhvdXQgYXV0b21hdGljIHVwbG9hZCB0byB0aGUgZGV2ZWxvcGVyLiIsCiAgICAgICJiYWNrdXBKYSI6ICLoqK3lrprjgYvjgonjg5Djg4Pjgq/jgqLjg4Pjg5fjgpLmm7jjgY3lh7rjgZfjgabkv53lrZjjgafjgY3jgb7jgZnjgILliYrpmaTjg7vmqZ/nqK7lpInmm7TliY3jgavkv53lrZjjgZfjgabjgY/jgaDjgZXjgYTjgIIiLAogICAgICAiYmFja3VwRW4iOiAiRXhwb3J0IGEgYmFja3VwIGZyb20gc2V0dGluZ3MgYmVmb3JlIGRlbGV0aW5nIHRoZSBhcHAgb3IgY2hhbmdpbmcgZGV2aWNlcy4iLAogICAgICAicHVyY2hhc2VzSmEiOiAi5bqD5ZGK5YmK6Zmk44Gu6LO85YWl5qmf6IO944GM44GC44KL5aC05ZCI44Gv44CB6Kit5a6a44GL44KJ6LO85YWl44Gu5b6p5YWD44KS6KGM44GI44G+44GZ44CCIiwKICAgICAgInB1cmNoYXNlc0VuIjogIklmIFJlbW92ZSBBZHMgaXMgYXZhaWxhYmxlLCByZXN0b3JlIGl0IGZyb20gdGhlIGFwcCBzZXR0aW5ncy4iCiAgICB9LAogICAgewogICAgICAiaWQiOiAibXlwcm9mIiwKICAgICAgIm5hbWUiOiAi44Oe44Kk44OX44Ot44OVIiwKICAgICAgImVtb2ppIjogIvCfjL8iLAogICAgICAiZGVzY3JpcHRpb25KYSI6ICLlubTpvaLjg7vjg5fjg63jg5XjgqPjg7zjg6vjg7vlrabmrbTjgoTogbfmrbTjga7lubTooajjgpLnrqHnkIbjgZfjgIHov73liqDjga7jg4fjgrbjgqTjg7Pjgqvjg7zjg4njgoLkvZzjgozjgovjgqLjg5fjg6rjgIIiLAogICAgICAiZGVzY3JpcHRpb25FbiI6ICJNYW5hZ2UgeW91ciBwcm9maWxlLCBhZ2UsIGFuZCBwZXJzb25hbCB0aW1lbGluZSwgYW5kIGNyZWF0ZSBhZGRpdGlvbmFsIGRlc2lnbiBjYXJkcy4iLAogICAgICAic2F2ZUphIjogIueUn+W5tOaciOaXpeODu+WQjeWJjeODu+S9j+aJgOODu+ODoeODvOODq+ODu+W5tOihqOODu+WGmeecn+ODu+OCq+ODvOODieOBruODh+ODvOOCv+OBr+err+acq+WGheOBq+S/neWtmOOBl+OBvuOBmeOAgumWi+eZuuiAhemBi+WWtuOCteODvOODkOODvOOBuOOBruiHquWLlemAgeS/oeOChOODreOCsOOCpOODs+apn+iDveOBr+OBguOCiuOBvuOBm+OCk+OAgiIsCiAgICAgICJzYXZlRW4iOiAiQmlydGggZGF0ZXMsIG5hbWVzLCBhZGRyZXNzZXMsIGVtYWlsLCB0aW1lbGluZSBldmVudHMsIHBob3RvcyBhbmQgY2FyZCBkYXRhIGFyZSBzdG9yZWQgb24gdGhlIGRldmljZS4gTm8gYXV0b21hdGljIHVwbG9hZCB0byBkZXZlbG9wZXItcnVuIHNlcnZlcnMgb3IgbG9naW4gaXMgcmVxdWlyZWQuIiwKICAgICAgImJhY2t1cEphIjogIuaomea6luOBruWAi+S6uuOCq+ODvOODieOBq+OBr+WFseacieODu+ODkOODg+OCr+OCouODg+ODl+apn+iDveOBr+OBguOCiuOBvuOBm+OCk+OAgui/veWKoOOCq+ODvOODieOBr+eUu+WDj+OBqOOBl+OBpuS/neWtmOODu+WFseacieOBp+OBjeOBvuOBmeOAguOCouODl+ODquWJiumZpOOBp+S/neWtmOWGheWuueOBjOWkseOCj+OCjOOCi+WgtOWQiOOBjOOBguOCi+OBn+OCgeOBlOazqOaEj+OBj+OBoOOBleOBhOOAgiIsCiAgICAgICJiYWNrdXBFbiI6ICJUaGUgZGVmYXVsdCBwZXJzb25hbCBjYXJkIGNhbm5vdCBiZSBleHBvcnRlZCBvciBiYWNrZWQgdXAgaW4gYXBwLiBBZGRpdGlvbmFsIGNhcmRzIGNhbiBiZSBzYXZlZCBvciBzaGFyZWQgYXMgaW1hZ2VzLiBEZWxldGluZyB0aGUgYXBwIG1heSBlcmFzZSBzYXZlZCBkYXRhLiIsCiAgICAgICJwdXJjaGFzZXNKYSI6ICLluoPlkYrliYrpmaTjga/nqI7ovrw0ODDlhobjga7osrfjgYTliIfjgoroqrLph5HjgafjgZnjgILos7zlhaXjgZfjgZ/loLTlkIjjga/oqK3lrprnlLvpnaLjga7jgIzos7zlhaXjgpLlvqnlhYPjgI3jgpLkvb/jgYjjgb7jgZnjgIIiLAogICAgICAicHVyY2hhc2VzRW4iOiAiVGhlIG5vbi1jb25zdW1hYmxlIFJlbW92ZSBBZHMgcHVyY2hhc2UgY29zdHMgSlBZIDQ4MCAodGF4IGluY2x1ZGVkKSBpbiBKYXBhbi4gUmVzdG9yZSB0aGUgcHVyY2hhc2UgZnJvbSBhcHAgc2V0dGluZ3MuIgogICAgfSwKICAgIHsKICAgICAgImlkIjogIndpc2hub3RlIiwKICAgICAgIm5hbWUiOiAi6aGY44GE44KS6IKy44Gm44KL44OO44O844OI77yIV2lzaCBOb3Rl77yJIiwKICAgICAgImVtb2ppIjogIuKcqCIsCiAgICAgICJkZXNjcmlwdGlvbkphIjogIumhmOOBhOOCkuiogOiRieOBq+OBl+OAgee+juOBl+OBhOmiqOaZr+OBruS4reOBp+aAneOBhOaPj+OBjeOAgeWbnuaVsOOChOWPtuOBo+OBn+aXpeOBruiomOmMsuOCkuaui+OBmeOCouODl+ODquOAgiIsCiAgICAgICJkZXNjcmlwdGlvbkVuIjogIldyaXRlIGRvd24gd2lzaGVzLCByZWZsZWN0IGluIHNjZW5pYyBtb21lbnRzLCBhbmQgcmVjb3JkIHNlc3Npb25zIGFuZCBtaWxlc3RvbmVzLiIsCiAgICAgICJzYXZlSmEiOiAi6aGY44GE44Gu5paH56ug44O76KiY6Yyy44O76Kit5a6a44Go5Y+W44KK6L6844KT44Gg5YaZ55yf44Gv56uv5pyr5YaF44Gr5L+d5a2Y44GX44G+44GZ44CC44Kv44Op44Km44OJ5ZCM5pyf44O744Ot44Kw44Kk44Oz44Gv44GC44KK44G+44Gb44KT44CCIiwKICAgICAgInNhdmVFbiI6ICJXaXNoZXMsIGhpc3RvcnksIHNldHRpbmdzIGFuZCBpbXBvcnRlZCBwaG90b3Mgc3RheSBvbiB5b3VyIGRldmljZTsgdGhlcmUgaXMgbm8gY2xvdWQgc3luYyBvciBsb2dpbi4iLAogICAgICAiYmFja3VwSmEiOiAi5qmf56iu5aSJ5pu055So44Gu44OQ44OD44Kv44Ki44OD44OX44KE5YaZ55yf44Gu44Kv44Op44Km44OJ5ZCM5pyf44Gv44GC44KK44G+44Gb44KT44CC44Ki44OX44Oq5YmK6Zmk44Gn6KiY6Yyy44KE5YaZ55yf44GM5aSx44KP44KM44KL5aC05ZCI44GM44GC44KK44G+44GZ44CCIiwKICAgICAgImJhY2t1cEVuIjogIk5vIGluLWFwcCBiYWNrdXAgb3IgcGhvdG8gY2xvdWQgc3luYyBpcyBwcm92aWRlZC4gRGVsZXRpbmcgdGhlIGFwcCBtYXkgZXJhc2UgeW91ciBsb2NhbCBkYXRhLiIsCiAgICAgICJwdXJjaGFzZXNKYSI6ICLluoPlkYrliYrpmaTjga/ml6XmnKzjgafnqI7ovrw0ODDlhobjga7osrfjgYTliIfjgorjgafjgZnjgILos7zlhaXmuIjjgb/jga7loLTlkIjjga/oqK3lrprjga7jgIzos7zlhaXjgpLlvqnlhYPjgI3jgYvjgonlvqnlhYPjgafjgY3jgb7jgZnjgIIiLAogICAgICAicHVyY2hhc2VzRW4iOiAiUmVtb3ZlIEFkcyBpcyBhIG9uZS10aW1lIHB1cmNoYXNlIChKUFkgNDgwIGluY2x1ZGluZyB0YXggaW4gSmFwYW4pLiBSZXN0b3JlIGl0IGluIGFwcCBzZXR0aW5ncy4iCiAgICB9LAogICAgewogICAgICAiaWQiOiAicGhvdG8tY2xlYW51cC1pb3MiLAogICAgICAibmFtZSI6ICLlhpnnnJ/mlbTnkIbvvIhQaG90byBDbGVhbnVw77yJIiwKICAgICAgImVtb2ppIjogIvCflrzvuI8iLAogICAgICAiZGVzY3JpcHRpb25KYSI6ICJpUGhvbmXjga7lhpnnnJ/jgoTli5XnlLvjgpLopovnm7TjgZfjgIHjgrnjg6/jgqTjg5fjg7vpoZ7kvLzmr5TovIPjg7vlrrnph4/poIbjgafmlbTnkIbjgZnjgovjgqLjg5fjg6rjgIIiLAogICAgICAiZGVzY3JpcHRpb25FbiI6ICJSZXZpZXcgYW5kIG9yZ2FuaXplIGlQaG9uZSBwaG90b3MgYW5kIHZpZGVvcyB3aXRoIHN3aXBlcywgc2ltaWxhci1waG90byBjb21wYXJpc29uIGFuZCBtZWFzdXJlZCBzaXplcy4iLAogICAgICAic2F2ZUphIjogIuWGmeecn+itmOWIpeWtkOOAgeS7leWIhuOBkeODu+aVtOeQhumAsuaNl+OAgemhnuS8vOWAmeijnOOChOWJiumZpOiomOmMsuetieOCkuerr+acq+WGheOBq+S/neWtmOOBl+OBvuOBmeOAgueUu+WDj+ino+aekOOBr+err+acq+WGheOBp+OBmeOAgiIsCiAgICAgICJzYXZlRW4iOiAiUGhvdG8gaWRlbnRpZmllcnMsIG9yZ2FuaXppbmcgcHJvZ3Jlc3MsIHNpbWlsYXIgY2FuZGlkYXRlcyBhbmQgZGVsZXRpb24gcmVjb3JkcyBhcmUgc3RvcmVkIG9uLWRldmljZS4gSW1hZ2UgYW5hbHlzaXMgaXMgbG9jYWwuIiwKICAgICAgImJhY2t1cEphIjogIuaVtOeQhuiomOmMsuOBruWwgueUqOODkOODg+OCr+OCouODg+ODl+ODu+apn+eorumWk+WQjOacn+OBr+acquaPkOS+m+OBp+OBmeOAguOCouODl+ODquWJiumZpOOBp+iomOmMsuOBjOWkseOCj+OCjOOCi+WgtOWQiOOBjOOBguOCiuOBvuOBmeOAguWGmeecn+WJiumZpOOBr2lDbG91ZOWGmeecn+OBq+OCguWQjOacn+OBleOCjOOCi+WgtOWQiOOBjOOBguOCiuOBvuOBmeOAgiIsCiAgICAgICJiYWNrdXBFbiI6ICJObyBkZWRpY2F0ZWQgYmFja3VwIG9yIGNyb3NzLWRldmljZSBzeW5jIG9mIG9yZ2FuaXppbmcgcmVjb3JkcyBpcyBwcm92aWRlZC4gUmVtb3ZpbmcgdGhlIGFwcCBtYXkgZXJhc2UgcmVjb3Jkcy4gUGhvdG8gZGVsZXRpb24gbWF5IHN5bmMgdmlhIGlDbG91ZCBQaG90b3MuIiwKICAgICAgInB1cmNoYXNlc0phIjogIuW6g+WRiuOBquOBl+izvOWFpeOBr+iyt+OBhOWIh+OCiuOBp+OBmeOAguizvOWFpea4iOOBv+OBruWgtOWQiOOBr+ioreWumuOBi+OCieW+qeWFg+OBp+OBjeOBvuOBmeOAguS+oeagvOOBr0FwcCBTdG9yZeOBruihqOekuuOBq+W+k+OBhOOBvuOBmeOAgiIsCiAgICAgICJwdXJjaGFzZXNFbiI6ICJSZW1vdmUgQWRzIGlzIGEgb25lLXRpbWUgcHVyY2hhc2UuIElmIHB1cmNoYXNlZCwgcmVzdG9yZSBpbiBTZXR0aW5nczsgc2VlIEFwcCBTdG9yZSBmb3IgcHJpY2UuIgogICAgfSwKICAgIHsKICAgICAgImlkIjogInZpZGVvLWpvaW4taW9zIiwKICAgICAgIm5hbWUiOiAi44K344Oz44OX44Or5YuV55S757WQ5ZCI77yIU2ltcGxlIFZpZGVvIEpvaW7vvIkiLAogICAgICAiZW1vamkiOiAi8J+OrCIsCiAgICAgICJkZXNjcmlwdGlvbkphIjogIuWGmeecn+ODqeOCpOODluODqeODquOChOODleOCoeOCpOODq+OBruWLleeUu+OCkuOAgemBuOOCk+OBoOmghueVquOBpzHmnKzjgavntZDlkIjjgZnjgovjgqLjg5fjg6rjgIIiLAogICAgICAiZGVzY3JpcHRpb25FbiI6ICJKb2luIHZpZGVvcyBmcm9tIFBob3RvcyBvciBGaWxlcyBpbiB5b3VyIGNob3NlbiBvcmRlci4iLAogICAgICAic2F2ZUphIjogIumBuOaKnuOBl+OBn+WLleeUu+OBruS9nOalreOCs+ODlOODvOOBqOWujOaIkOWLleeUu+OCkuerr+acq+WGheOBp+WHpueQhuOBl+OBvuOBmeOAguS/neWtmOOBl+OBn+WLleeUu+OBr+WGmeecn+OCouODl+ODquOBq+i/veWKoOOBleOCjOOBvuOBmeOAguWFg+OBruWLleeUu+OBr+WkieabtOOBl+OBvuOBm+OCk+OAgiIsCiAgICAgICJzYXZlRW4iOiAiU2VsZWN0ZWQgd29ya2luZyBjb3BpZXMgYW5kIGpvaW5lZCB2aWRlb3MgYXJlIHByb2Nlc3NlZCBvbi1kZXZpY2UuIFNhdmVkIHZpZGVvcyBhcmUgYWRkZWQgdG8gUGhvdG9zLiBPcmlnaW5hbHMgYXJlIG5vdCBtb2RpZmllZC4iLAogICAgICAiYmFja3VwSmEiOiAi57eo6ZuG5Lit44Gu5L2c5qWt44OH44O844K/44Gu5bCC55So44OQ44OD44Kv44Ki44OD44OX44O75ZCM5pyf44Gv44GC44KK44G+44Gb44KT44CC44Ki44OX44Oq5YmK6Zmk44Gn5L2c5qWt44OH44O844K/44GM5aSx44KP44KM44KL5aC05ZCI44GM44GC44KK44G+44GZ44CC5YaZ55yf44Ki44OX44Oq44Gr5L+d5a2Y5riI44G/44Gu5YuV55S744Gv44Ki44OX44Oq44Gu5YmK6Zmk44Gg44GR44Gn44Gv5raI44GI44G+44Gb44KT44CCIiwKICAgICAgImJhY2t1cEVuIjogIk5vIGRlZGljYXRlZCBiYWNrdXAgb3Igc3luY2hyb25pemF0aW9uIG9mIGVkaXRpbmcgZGF0YSBpcyBwcm92aWRlZC4gUmVtb3ZpbmcgdGhlIGFwcCBtYXkgZXJhc2UgaXRzIHdvcmtpbmcgZGF0YSwgYnV0IG5vdCB2aWRlb3MgYWxyZWFkeSBzYXZlZCBpbiBQaG90b3MuIiwKICAgICAgInB1cmNoYXNlc0phIjogIuW6g+WRiuOBquOBl+izvOWFpeOBr+iyt+OBhOWIh+OCiuOBp+OAgeioreWumuOBi+OCieW+qeWFg+OBp+OBjeOBvuOBmeOAguS+oeagvOOBr0FwcCBTdG9yZeOBruihqOekuuOBq+W+k+OBhOOBvuOBmeOAguS7u+aEj+OBruWLleeUu+W6g+WRiuOBp+WgsemFrOOBjOaIkOeri+OBmeOCi+OBqOW9k+aXpeS4reOBruW6g+WRiuOCkumdnuihqOekuuOBq+OBp+OBjeOBvuOBmeOAgiIsCiAgICAgICJwdXJjaGFzZXNFbiI6ICJSZW1vdmUgQWRzIGlzIGEgb25lLXRpbWUgcHVyY2hhc2UsIHJlc3RvcmFibGUgaW4gU2V0dGluZ3MuIFNlZSBBcHAgU3RvcmUgZm9yIHByaWNlLiBBbiBvcHRpb25hbCByZXdhcmRlZCBhZCBjYW4gaGlkZSBhZHMgdW50aWwgdGhlIGVuZCBvZiB0aGUgbG9jYWwgZGF5LiIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJ2aWRlby1jb21wcmVzcy1pb3MiLAogICAgICAibmFtZSI6ICLjgrfjg7Pjg5fjg6vli5XnlLvlnKfnuK7vvIhTaW1wbGUgVmlkZW8gQ29tcHJlc3Nvcu+8iSIsCiAgICAgICJlbW9qaSI6ICLwn46e77iPIiwKICAgICAgImRlc2NyaXB0aW9uSmEiOiAi5YaZ55yf44KE44OV44Kh44Kk44Or44Gu5YuV55S744KS44CBM+autemajuOBi+OCiemBuOOCk+OBp+err+acq+WGheOBp+Wcp+e4ruOBl+OBvuOBmeOAgiIsCiAgICAgICJkZXNjcmlwdGlvbkVuIjogIkNvbXByZXNzIHZpZGVvcyBmcm9tIFBob3RvcyBvciBGaWxlcyBvbiB5b3VyIGRldmljZSB1c2luZyBvbmUgb2YgdGhyZWUgbGV2ZWxzLiIsCiAgICAgICJzYXZlSmEiOiAi5L+d5a2Y44GX44Gf5Ye65Yqb44Gv5YaZ55yf44Ki44OX44Oq44Gr6L+95Yqg44GV44KM44G+44GZ44CC5YWD5YuV55S744Gv5aSJ5pu044GX44G+44Gb44KT44CC5Zyn57iu57WQ5p6c44Gv57Sg5p2Q44Gr44KI44Gj44Gm55Ww44Gq44KK44G+44GZ44CCIiwKICAgICAgInNhdmVFbiI6ICJTYXZlZCBvdXRwdXRzIGFyZSBhZGRlZCB0byBQaG90b3MuIE9yaWdpbmFsIHZpZGVvcyBhcmUga2VwdC4gQ29tcHJlc3Npb24gcmVzdWx0cyB2YXJ5IHdpdGggdGhlIHNvdXJjZS4iLAogICAgICAiYmFja3VwSmEiOiAi44Ki44OX44Oq5YmK6Zmk44Gn44Ki44OX44Oq5YaF44Gu5L2c5qWt44Kz44OU44O844GM5raI44GI44KL5aC05ZCI44GM44GC44KK44G+44GZ44CC5YaZ55yf44Gr5L+d5a2Y5riI44G/44Gu5Ye65Yqb44Gv5YaZ55yf44Ki44OX44Oq44Gn566h55CG44GX44G+44GZ44CCIiwKICAgICAgImJhY2t1cEVuIjogIlJlbW92aW5nIHRoZSBhcHAgbWF5IGRlbGV0ZSBsb2NhbCB3b3JraW5nIGNvcGllcy4gU2F2ZWQgb3V0cHV0cyBhcmUgbWFuYWdlZCBpbiBQaG90b3MuIiwKICAgICAgInB1cmNoYXNlc0phIjogIuW6g+WRiuOBquOBl+OBr+iyt+OBhOWIh+OCiuOBp+OAgeioreWumuOBi+OCieW+qeWFg+OBp+OBjeOBvuOBmeOAguS7u+aEj+OBruWLleeUu+W6g+WRiuOBp+WgsemFrOOCkueNsuW+l+OBl+OBn+WgtOWQiOOBr+W9k+aXpeS4reOBruW6g+WRiuOCkumdnuihqOekuuOBq+OBp+OBjeOBvuOBmeOAgiIsCiAgICAgICJwdXJjaGFzZXNFbiI6ICJSZW1vdmUgQWRzIGlzIGEgb25lLXRpbWUgcHVyY2hhc2UgYW5kIGNhbiBiZSByZXN0b3JlZCBpbiBTZXR0aW5ncy4gQW4gb3B0aW9uYWwgcmV3YXJkZWQgdmlkZW8gY2FuIGhpZGUgYWRzIGZvciB0aGUgcmVzdCBvZiB0aGUgbG9jYWwgZGF5LiIKICAgIH0KICBdCn0K
+{
+  "schemaVersion": 1,
+  "contactEmail": "yuta.room.info@gmail.com",
+  "privacyPolicyUrl": "https://arakiyuuta0314-sketch.github.io/app-legal-pages/privacy/",
+  "apps": [
+    {
+      "id": "flip-fix-market",
+      "name": "FLIP & FIX Market",
+      "emoji": "🔧",
+      "descriptionJa": "モノを修理して、お店と街を育てるゲーム。",
+      "descriptionEn": "A repair and town-building game.",
+      "saveJa": "ゲームの進行は端末内に保存します。クラウド同期はありません。",
+      "saveEn": "Game progress is stored on your device. Cloud sync is not available.",
+      "backupJa": "アプリを削除すると進行状況が失われる場合があります。",
+      "backupEn": "Deleting the app may erase locally saved progress.",
+      "purchasesJa": "広告削除の購入機能がある場合は、ゲームの設定から購入の復元を行えます。",
+      "purchasesEn": "If Remove Ads is available, use Restore Purchases in the game's settings."
+    },
+    {
+      "id": "coinjar500",
+      "name": "こつこつ500円貯金",
+      "emoji": "🐷",
+      "descriptionJa": "500円玉の貯金記録と目標を手軽に管理するアプリ。",
+      "descriptionEn": "A simple tracker for 500-yen coin savings and goals.",
+      "saveJa": "貯金額・目標・履歴は端末内に保存します。開発者への自動送信はありません。",
+      "saveEn": "Your savings, goals and history are stored locally, without automatic upload to the developer.",
+      "backupJa": "設定からバックアップを書き出して保存できます。削除・機種変更前に保存してください。",
+      "backupEn": "Export a backup from settings before deleting the app or changing devices.",
+      "purchasesJa": "広告削除の購入機能がある場合は、設定から購入の復元を行えます。",
+      "purchasesEn": "If Remove Ads is available, restore it from the app settings."
+    },
+    {
+      "id": "myprof",
+      "name": "マイプロフ",
+      "emoji": "🌿",
+      "descriptionJa": "年齢・プロフィール・学歴や職歴の年表を管理し、追加のデザインカードも作れるアプリ。",
+      "descriptionEn": "Manage your profile, age, and personal timeline, and create additional design cards.",
+      "saveJa": "生年月日・名前・住所・メール・年表・写真・カードのデータは端末内に保存します。開発者運営サーバーへの自動送信やログイン機能はありません。",
+      "saveEn": "Birth dates, names, addresses, email, timeline events, photos and card data are stored on the device. No automatic upload to developer-run servers or login is required.",
+      "backupJa": "標準の個人カードには共有・バックアップ機能はありません。追加カードは画像として保存・共有できます。アプリ削除で保存内容が失われる場合があるためご注意ください。",
+      "backupEn": "The default personal card cannot be exported or backed up in app. Additional cards can be saved or shared as images. Deleting the app may erase saved data.",
+      "purchasesJa": "広告削除は税込480円の買い切り課金です。購入した場合は設定画面の「購入を復元」を使えます。",
+      "purchasesEn": "The non-consumable Remove Ads purchase costs JPY 480 (tax included) in Japan. Restore the purchase from app settings."
+    },
+    {
+      "id": "wishnote",
+      "name": "願いを育てるノート（Wish Note）",
+      "emoji": "✨",
+      "descriptionJa": "願いを言葉にし、美しい風景の中で思い描き、回数や叶った日の記録を残すアプリ。",
+      "descriptionEn": "Write down wishes, reflect in scenic moments, and record sessions and milestones.",
+      "saveJa": "願いの文章・記録・設定と取り込んだ写真は端末内に保存します。クラウド同期・ログインはありません。",
+      "saveEn": "Wishes, history, settings and imported photos stay on your device; there is no cloud sync or login.",
+      "backupJa": "機種変更用のバックアップや写真のクラウド同期はありません。アプリ削除で記録や写真が失われる場合があります。",
+      "backupEn": "No in-app backup or photo cloud sync is provided. Deleting the app may erase your local data.",
+      "purchasesJa": "広告削除は日本で税込480円の買い切りです。購入済みの場合は設定の「購入を復元」から復元できます。",
+      "purchasesEn": "Remove Ads is a one-time purchase (JPY 480 including tax in Japan). Restore it in app settings."
+    },
+    {
+      "id": "photo-cleanup-ios",
+      "name": "写真整理（Photo Cleanup）",
+      "emoji": "🖼️",
+      "descriptionJa": "iPhoneの写真や動画を見直し、スワイプ・類似比較・容量順で整理するアプリ。",
+      "descriptionEn": "Review and organize iPhone photos and videos with swipes, similar-photo comparison and measured sizes.",
+      "saveJa": "写真識別子、仕分け・整理進捗、類似候補や削除記録等を端末内に保存します。画像解析は端末内です。",
+      "saveEn": "Photo identifiers, organizing progress, similar candidates and deletion records are stored on-device. Image analysis is local.",
+      "backupJa": "整理記録の専用バックアップ・機種間同期は未提供です。アプリ削除で記録が失われる場合があります。写真削除はiCloud写真にも同期される場合があります。",
+      "backupEn": "No dedicated backup or cross-device sync of organizing records is provided. Removing the app may erase records. Photo deletion may sync via iCloud Photos.",
+      "purchasesJa": "広告なし購入は買い切りです。購入済みの場合は設定から復元できます。価格はApp Storeの表示に従います。",
+      "purchasesEn": "Remove Ads is a one-time purchase. If purchased, restore in Settings; see App Store for price."
+    },
+    {
+      "id": "video-join-ios",
+      "name": "シンプル動画結合（Simple Video Join）",
+      "emoji": "🎬",
+      "descriptionJa": "写真ライブラリやファイルの動画を、選んだ順番で1本に結合するアプリ。",
+      "descriptionEn": "Join videos from Photos or Files in your chosen order.",
+      "saveJa": "選択した動画の作業コピーと完成動画を端末内で処理します。保存した動画は写真アプリに追加されます。元の動画は変更しません。",
+      "saveEn": "Selected working copies and joined videos are processed on-device. Saved videos are added to Photos. Originals are not modified.",
+      "backupJa": "編集中の作業データの専用バックアップ・同期はありません。アプリ削除で作業データが失われる場合があります。写真アプリに保存済みの動画はアプリの削除だけでは消えません。",
+      "backupEn": "No dedicated backup or synchronization of editing data is provided. Removing the app may erase its working data, but not videos already saved in Photos.",
+      "purchasesJa": "広告なし購入は買い切りで、設定から復元できます。価格はApp Storeの表示に従います。任意の動画広告で報酬が成立すると当日中の広告を非表示にできます。",
+      "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See App Store for price. An optional rewarded ad can hide ads until the end of the local day."
+    },
+    {
+      "id": "video-compress-ios",
+      "name": "シンプル動画圧縮（Simple Video Compressor）",
+      "emoji": "🎞️",
+      "descriptionJa": "写真やファイルの動画を、3段階から選んで端末内で圧縮します。",
+      "descriptionEn": "Compress videos from Photos or Files on your device using one of three levels.",
+      "saveJa": "保存した出力は写真アプリに追加されます。元動画は変更しません。圧縮結果は素材によって異なります。",
+      "saveEn": "Saved outputs are added to Photos. Original videos are kept. Compression results vary with the source.",
+      "backupJa": "アプリ削除でアプリ内の作業コピーが消える場合があります。写真に保存済みの出力は写真アプリで管理します。",
+      "backupEn": "Removing the app may delete local working copies. Saved outputs are managed in Photos.",
+      "purchasesJa": "広告なしは買い切りで、設定から復元できます。任意の動画広告で報酬を獲得した場合は当日中の広告を非表示にできます。",
+      "purchasesEn": "Remove Ads is a one-time purchase and can be restored in Settings. An optional rewarded video can hide ads for the rest of the local day."
+    }
+  ]
+}
