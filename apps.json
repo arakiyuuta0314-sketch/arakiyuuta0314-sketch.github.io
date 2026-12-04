@@ -93,6 +93,32 @@
       "backupEn": "Removing the app may delete local working copies. Saved outputs are managed in Photos.",
       "purchasesJa": "広告なしは買い切りで、設定から復元できます。任意の動画広告で報酬を獲得した場合は当日中の広告を非表示にできます。",
       "purchasesEn": "Remove Ads is a one-time purchase and can be restored in Settings. An optional rewarded video can hide ads for the rest of the local day."
+    },
+    {
+      "id": "collage-ios",
+      "name": "シンプル写真・動画コラージュ（Simple Photo & Video Collage）",
+      "emoji": "🖼️",
+      "descriptionJa": "複数の写真や動画を1画面に並べてコラージュを作成します。",
+      "descriptionEn": "Arrange multiple photos and videos on a single canvas to create a collage.",
+      "saveJa": "選択した写真・動画の作業コピーと完成したコラージュを端末内で処理します。保存した出力は写真アプリに追加されます。元の素材は変更しません。",
+      "saveEn": "Working copies of selected photos and videos and finished collages are processed on-device. Saved outputs are added to Photos. Originals are not modified.",
+      "backupJa": "編集中の作業データの専用バックアップ・同期はありません。アプリ削除で作業データが失われる場合があります。写真アプリに保存済みの出力はアプリの削除だけでは消えません。",
+      "backupEn": "No dedicated backup or synchronization of editing data is provided. Removing the app may erase its working data, but not outputs already saved in Photos.",
+      "purchasesJa": "広告なし購入は買い切りで、設定から復元できます。価格はApp Storeの表示に従います。任意の動画広告で報酬が成立すると当日中の広告を非表示にできます。",
+      "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See App Store for price. An optional rewarded ad can hide ads until the end of the local day."
+    },
+    {
+      "id": "video-extract-ios",
+      "name": "シンプル動画抜き出し（Simple Video Extractor）",
+      "emoji": "🎬",
+      "descriptionJa": "動画から写真・音声を取り出し、音声を付け替えたりBGMを加えたりできます。",
+      "descriptionEn": "Extract photos or audio from videos, replace sound, add background music, or mute a video.",
+      "saveJa": "選択した素材を端末内で処理します。写真・動画は写真アプリへ、音声はM4A形式で利用者が選んだ保存先へ保存できます。元の素材は変更しません。",
+      "saveEn": "Selected media is processed on your device. Save photos and videos to Photos and M4A audio to your chosen destination. Originals are kept.",
+      "backupJa": "編集中のデータの専用バックアップ・同期はありません。アプリを削除すると作業コピーが失われる場合があります。保存済みの出力は保存先で管理してください。",
+      "backupEn": "No dedicated backup or sync of editing data is provided. Removing the app may delete working copies. Manage saved outputs in their chosen destinations.",
+      "purchasesJa": "広告なし購入は買い切りで、設定から復元できます。価格はApp Storeの表示に従います。任意のリワード広告で報酬が成立すると当日中の広告を非表示にできます。",
+      "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See App Store for price. An optional rewarded ad can hide ads for the rest of the local day."
     }
   ]
 }
