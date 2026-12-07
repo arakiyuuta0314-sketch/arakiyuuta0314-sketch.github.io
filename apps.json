@@ -119,6 +119,19 @@
       "backupEn": "No dedicated backup or sync of editing data is provided. Removing the app may delete working copies. Manage saved outputs in their chosen destinations.",
       "purchasesJa": "広告なし購入は買い切りで、設定から復元できます。価格はApp Storeの表示に従います。任意のリワード広告で報酬が成立すると当日中の広告を非表示にできます。",
       "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See App Store for price. An optional rewarded ad can hide ads for the rest of the local day."
+    },
+    {
+      "id": "photo-compress-ios",
+      "name": "かんたん写真圧縮（Easy Photo Compress & Convert）",
+      "emoji": "🖼️",
+      "descriptionJa": "写真の圧縮、サイズ変更、HEIC・JPG・PNG変換をまとめて行えます。",
+      "descriptionEn": "Compress, resize and convert HEIC, JPG and PNG photos in batches.",
+      "saveJa": "画像は端末内で処理し、写真やファイルに保存できます。元写真は変更・削除しません。容量・形式を保持したい場合はファイルに保存してください。",
+      "saveEn": "Images are processed on-device and can be saved to Photos or Files. Originals are kept. Save to Files to retain the exact output size and format.",
+      "backupJa": "アプリ削除で作業コピーが失われる場合があります。保存済みの写真は保存先で管理してください。",
+      "backupEn": "Deleting the app may erase working copies. Manage saved photos in their chosen destinations.",
+      "purchasesJa": "広告削除は買い切りで、設定から復元できます。価格はApp Storeの表示に従います。任意の動画広告で報酬が成立すると当日中の広告を非表示にできます。",
+      "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See App Store for price. An optional rewarded ad can hide ads for the rest of the local day."
     }
   ]
 }
