@@ -132,6 +132,19 @@
       "backupEn": "Deleting the app may erase working copies. Manage saved photos in their chosen destinations.",
       "purchasesJa": "広告削除は買い切りで、設定から復元できます。価格はApp Storeの表示に従います。任意の動画広告で報酬が成立すると当日中の広告を非表示にできます。",
       "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See App Store for price. An optional rewarded ad can hide ads for the rest of the local day."
+    },
+    {
+      "id": "image-collection-browser-ios",
+      "name": "画像一括保存 - ピクブラウザ（PicBrowser）",
+      "emoji": "🖼️",
+      "descriptionJa": "保存が許可されているWeb画像を選択・連番指定で収集し、フォルダで整理・閲覧するブラウザ。",
+      "descriptionEn": "Collect permitted web images using selection or numeric ranges, then organize and view them in folders.",
+      "saveJa": "閲覧履歴・ブックマーク・保存画像・整理情報を端末内で管理します。閲覧先へ通常のWeb通信が発生します。開発者運営サーバーへの画像の自動送信やアプリ独自のクラウド同期はありません。",
+      "saveEn": "Browsing history, bookmarks, images and library data are managed on-device. Sites receive ordinary web requests. No automatic image uploads to developer-operated servers or in-app cloud sync.",
+      "backupJa": "アプリ削除で保存画像等が失われる場合があります。購入済みの書き出し機能で写真・ファイル・ZIP・PDFとして保存できます。",
+      "backupEn": "Deleting the app may erase saved images. The purchased export feature saves to Photos, Files, ZIP or PDF.",
+      "purchasesJa": "書き出し機能は日本で480円の買い切りです。ブラウザの「…」または購入案内画面から購入を復元できます。広告削除ではありません。",
+      "purchasesEn": "Unlock Export is a non-consumable JPY 480 purchase in Japan, restorable from the browser menu or unlock screen. It does not remove ads."
     }
   ]
 }
