@@ -158,6 +158,19 @@
       "backupEn": "No dedicated backup or cross-device sync is provided. Removing the app may erase local progress.",
       "purchasesJa": "広告削除は買い切りです。設定の「購入を復元」から復元できます。価格はApp Storeの表示に従います。",
       "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See the App Store for price."
+    },
+    {
+      "id": "arrow-escape-puzzle-ios",
+      "name": "矢印パズル - 絵の正体",
+      "emoji": "➡️",
+      "descriptionJa": "矢印を消すと絵が現れる、100作品・300問のアートパズル。",
+      "descriptionEn": "Remove arrows to reveal hidden artwork in 100 artworks and 300 puzzles.",
+      "saveJa": "問題の進行、完成作品とアルバム、設定は端末内に保存します。アカウントやアプリ独自のクラウド同期はありません。",
+      "saveEn": "Puzzle progress, completed artworks, album records and settings are stored on-device. No account or in-app cloud sync.",
+      "backupJa": "専用のバックアップ・機種間同期はありません。アプリ削除で記録が失われる場合があります。",
+      "backupEn": "No dedicated backup or cross-device sync is provided. Removing the app may erase local progress.",
+      "purchasesJa": "広告削除は買い切りです。設定の「購入を復元」から復元できます。価格はApp Storeの表示に従います。",
+      "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See the App Store for price."
     }
   ]
 }
