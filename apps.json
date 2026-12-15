@@ -145,6 +145,19 @@
       "backupEn": "Deleting the app may erase saved images. The purchased export feature saves to Photos, Files, ZIP or PDF.",
       "purchasesJa": "書き出し機能は日本で480円の買い切りです。ブラウザの「…」または購入案内画面から購入を復元できます。広告削除ではありません。",
       "purchasesEn": "Unlock Export is a non-consumable JPY 480 purchase in Japan, restorable from the browser menu or unlock screen. It does not remove ads."
+    },
+    {
+      "id": "color-sort-puzzle-ios",
+      "name": "色彩アトリエ - 水の色分けパズル",
+      "emoji": "💧",
+      "descriptionJa": "通常1,000問と特殊200問を、タップやドラッグで遊ぶ水の色分けパズル。",
+      "descriptionEn": "Sort colored water by tapping or dragging in 1,000 normal and 200 special puzzles.",
+      "saveJa": "ステージ進行、星評価、途中の問題、日替わり問題と設定は端末内に保存します。アカウントやアプリ独自のクラウド同期はありません。",
+      "saveEn": "Stage progress, stars, unfinished and daily puzzles, and settings are stored on-device. No account or in-app cloud sync.",
+      "backupJa": "専用のバックアップ・機種間同期はありません。アプリ削除で記録が失われる場合があります。",
+      "backupEn": "No dedicated backup or cross-device sync is provided. Removing the app may erase local progress.",
+      "purchasesJa": "広告削除は買い切りです。設定の「購入を復元」から復元できます。価格はApp Storeの表示に従います。",
+      "purchasesEn": "Remove Ads is a one-time purchase, restorable in Settings. See the App Store for price."
     }
   ]
 }
